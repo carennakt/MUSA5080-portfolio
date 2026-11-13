@@ -1,0 +1,31 @@
+---
+title: "Week 11"
+description: "---"
+date: 2026-11-13
+---
+
+Reviewed, it was very very helpful
+
+looked into probability and odds as well as the confusion matrix
+
+|            | sick    | healthy |
+|------------|---------|---------|
+| Quarentine | 14 (TP) | 13 (FP) |
+| Home       | 2 (FN)  | 11 (TN) |
+|            |         |         |
+
+True Positive Rate = 14/16 = 0.88
+
+False Positive Rate = 13/24 = 0.54
+
+Fun Worksheet on ROC
+
+Receiver Operator Characteristic
+
+Area under the curve = AOC
+
+- Perfection is 1
+
+- Coin Flip is 0.5
+
+- Ours was 0.78
