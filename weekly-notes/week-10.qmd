@@ -1,0 +1,41 @@
+---
+title: "Week 10"
+description: "---"
+date: 2026-09-18
+---
+
+The data:
+
+- Broward county Florida file showing everyone screened with compas in 2013
+
+- if the probability of something happening is 0.8 what is the odds
+
+- 0.8/1-0.8 = 4
+
+- if something has a 50% chance of happening
+
+- 0.5/(1-0.5) = 1 even likelyhood that it happens and that it doesnt happen
+
+- p = 0.455
+
+- 0.455/(1 - 0.445) = 0.835 for every 100 people not rearrested 84 are.
+
+- probability, odds, ln(odds), then back into probability
+
+- negative value with log odds are probabilities below 50
+
+Fitting it
+
+- reading coefficients
+
+Sensitivity = of all the people who had the disease how many did we catch
+
+- TP / (TP + FN)
+
+Specificity = pf all the people who did not have the disease how many did we correctly leave along
+
+- TN / (TN + FP)
+
+Precision = of all the predicted sick how many actually were
+
+- TP/ (TP + FP)
