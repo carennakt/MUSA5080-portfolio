@@ -2,7 +2,10 @@
   {
     "listing": "/weekly-notes/index.html",
     "items": [
+      "/weekly-notes/week-11.html",
       "/weekly-notes/week-04.html",
+      "/weekly-notes/week-05.html",
+      "/weekly-notes/week-10.html",
       "/weekly-notes/week-02.html",
       "/weekly-notes/week-03.html",
       "/weekly-notes/week-01.html"
@@ -11,10 +14,12 @@
   {
     "listing": "/assignments/index.html",
     "items": [
-      "/assignments/cktpart - Copy.html",
+      "/assignments/assignment4.html",
+      "/assignments/assignment6.html",
       "/assignments/assign-5 - Copy.html",
       "/assignments/assign-5.html",
       "/assignments/assignment2 .html",
+      "/assignments/assignment2.html",
       "/assignments/assignment3.html"
     ]
   }
